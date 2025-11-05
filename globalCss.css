@@ -1,0 +1,30 @@
+:root {
+  /* colors */
+  --background-page-color: rgb(196, 208, 196);
+  --background-calculator-body-color: rgb(235, 210, 214);
+  --background-taps-color: rgb(211, 205, 205);
+  --calculator-taps-text-color: rgb(39, 39, 49);
+  --calculator-background-input-field: white;
+  --calculator-background-operators-color: rgb(184, 134, 134);
+}
+html {
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  background-color: var(--background-page-color);
+  padding: 30px;
+  padding: 0;
+  margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
